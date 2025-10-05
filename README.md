@@ -7,7 +7,7 @@
 
 ---
 
-## 🟢 Pokretanje aplikacije
+##  Pokretanje aplikacije
 
 1. **Instalacija zavisnosti i kreiranje `.env` fajla**
 ```bash
